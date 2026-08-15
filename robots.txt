@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://appriqa.com/sitemap.xml
